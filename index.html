@@ -1,0 +1,33 @@
+<?php
+if($_POST)
+{
+$name = $_POST['name'];
+$email = $_POST['email'];
+
+echo "Registration Successful <br>";
+echo "Name: ".$name."<br>";
+echo "Email: ".$email;
+}
+?>
+
+<html>
+<head>
+<title>Registration Form</title>
+</head>
+
+<body>
+
+<h2>User Registration</h2>
+
+<form method="post">
+
+Name: <input type="text" name="name"><br><br>
+
+Email: <input type="email" name="email"><br><br>
+
+<input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
